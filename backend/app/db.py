@@ -1,9 +1,10 @@
 """数据库连接与模型基座（最小示例）。"""
+
+import os
 from datetime import datetime
 
 from sqlalchemy import DateTime, Integer, String, create_engine
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
-import os
 
 DATABASE_URL = os.environ["DATABASE_URL"]
 
