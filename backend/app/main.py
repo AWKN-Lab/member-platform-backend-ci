@@ -7,3 +7,4 @@ app = FastAPI(title="member-platform-backend-ci-sample")
 @app.get("/healthz")
 def healthz() -> dict:
     return {"status": "ok"}
+touch
