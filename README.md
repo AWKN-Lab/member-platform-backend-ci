@@ -23,3 +23,4 @@ pytest -q --cov=app --cov-report=xml --junitxml=report.xml
 - JUnit 与 coverage 报告作为 artifact 保留 14 天
 - 并发控制：同一分支新提交取消旧运行（concurrency + cancel-in-progress）
 - 所有第三方 action 固定到 40 位提交 SHA；`permissions` 只给 `contents: read`
+# ci sample backend
